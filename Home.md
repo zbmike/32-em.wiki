@@ -4,4 +4,4 @@ Welcome to the 32-em wiki!
 -------------------------
 
 * [MVP list](https://github.com/zbmike/32-em/wiki/MVP-list)
-* Schema
+* [Schema](https://github.com/zbmike/32-em/wiki/Schema)
