@@ -1,4 +1,5 @@
-<pre><code> {
+```js
+{
   entities: {
     photos: {
       1: {
@@ -116,4 +117,5 @@
     commentForm: ["Comment body cannot be blank"],
   },
   session: { currentUserId: 23 }
-} </code></pre>
+} 
+```
