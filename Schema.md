@@ -17,6 +17,7 @@
 |column name|data type|details|
 |---|:---:|---|
 |id| integer |not null, primary key|
+|photo|file|not null|
 |title| string |not null, indexed|
 |description| string | |
 |privacy| integer |not null|
