@@ -10,7 +10,8 @@
         location: "New York",
         category: 5,
         authorId: 23,
-        tags: [2,3,4]
+        tags: [2,3,4],
+        comments: [1]
       },
       2: {
         id: 2,
@@ -21,19 +22,28 @@
         location: "Egypt",
         category: 5,
         authorId: 34,
-        tags: [1,3]
+        tags: [1,3],
+        comments: [2,3]
       }
     },
     users: {
+      3: {
+        id: 3,
+        username: "SYlgr",
+        postedPhoto: [],
+        authoredComments: [1]
+      },
       23: {
         id: 23,
         username: "zbmike",
-        postedPhoto: [1]
+        postedPhoto: [1],
+        authoredComments: [2]
       },
       34: {
         id: 34,
         username: "christyyn",
-        postedPhoto: [2]
+        postedPhoto: [2],
+        comments: [3]
       }
     },
     photoLikes: {
