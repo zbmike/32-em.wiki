@@ -97,3 +97,20 @@
 * `photo_id` references `photos`
 * `gallery_id` references `galleries`
 * index on `[:gallery_id, :photo_id], unique:true` unique pairs
+
+## `comments`
+|column name|data type|details|
+|---|:---:|---|
+|id| integer |not null, primary key|
+|body| string |not null|
+|photo_id| integer |not null, indexed, foreign key|
+|commenter_id| integer |not null, indexed, foreign key|
+|parent_comment_id|integer|indexed, foreign key|
+|created_at| datetime |not null|
+|updated_at| datetime |not null|
+* `photo_id` references `photos`
+* `commenter_id` references `users`
+* `parent_comment_id` self references `comments`
+* index on `photo_id`
+* index on `commenter_id`
+* index on `parent_comment_id`
