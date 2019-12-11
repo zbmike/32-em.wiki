@@ -5,6 +5,7 @@
       1: {
         id: 1,
         title: "Blue Moon over Sea",
+        photoFileUrl: "/somehash1/blue-moon-over-sea.jpg"
         description: "Near Astoria Park",
         privacy: 1,
         location: "New York",
@@ -16,6 +17,7 @@
       2: {
         id: 2,
         title: "Miracle in Desert",
+        photoFileUrl: "/somehash2/miracle-in-desert.jpg"
         description: "Great Pyramids",
         privacy: 1,
         location: "Egypt",
