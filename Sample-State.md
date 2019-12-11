@@ -4,7 +4,6 @@
     photos: {
       1: {
         id: 1,
-        photoUrl: "assets/hash1.jpg",
         title: "Blue Moon over Sea",
         description: "Near Astoria Park",
         privacy: 1,
@@ -16,7 +15,6 @@
       },
       2: {
         id: 2,
-        photoUrl: "assets/hash2.jpg",
         title: "Miracle in Desert",
         description: "Great Pyramids",
         privacy: 1,
