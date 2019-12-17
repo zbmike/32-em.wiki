@@ -26,4 +26,4 @@
   * Information of a certain user is displayed, such as followers and following count.
   * Also a collection view of photos posted by that user.
 
-### 7. Production README (12/19/2018, 0.5 days)
+### 7. Production README (12/20/2018, 0.5 days)
